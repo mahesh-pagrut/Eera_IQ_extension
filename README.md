@@ -9,6 +9,9 @@ The project has implemented **Milestones 1–8**: project foundation, floating a
 - React and JavaScript (ES modules)
 - Vite
 - Tailwind CSS 4
+- Github
+- React DOM
+- Data Structures And Algorithms 
 - Chrome Extension Manifest V3
 - Web Speech API (`SpeechRecognition`, with Chrome's `webkitSpeechRecognition` fallback)
 - Chrome TTS API (`chrome.tts`) for production extension speech output
