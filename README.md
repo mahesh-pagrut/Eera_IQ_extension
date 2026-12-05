@@ -1,4 +1,4 @@
-# Eera
+## Eera
 
 Eera is a personal AI browser assistant being developed as a Chrome extension. The long-term goal is a friendly, conversational assistant that can help with browser tasks using voice and text.
 
